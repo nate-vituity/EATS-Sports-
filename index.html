@@ -363,20 +363,20 @@
 
 <div class="header">
   <h1>Game Day!</h1>
-  <p>Fall 2026 &middot; Tommy, Emma &amp; Avery's schedules</p>
+  <p>Winter 2026-27 &middot; Tommy, Emma &amp; Avery's schedules</p>
 </div>
 
 <div class="filters">
   <button class="filter-btn active-all" onclick="filterGames('all')">All Games</button>
-  <button class="filter-btn" onclick="filterGames('tommy')">Tommy ⚾</button>
-  <button class="filter-btn" onclick="filterGames('emma')">Emma ⚽</button>
-  <button class="filter-btn" onclick="filterGames('avery')">Avery 🥎</button>
+  <button class="filter-btn" onclick="filterGames('tommy')">Tommy 🏀</button>
+  <button class="filter-btn" onclick="filterGames('emma')">Emma</button>
+  <button class="filter-btn" onclick="filterGames('avery')">Avery 🏀</button>
 </div>
 
 <div class="legend">
-  <div class="legend-item"><div class="legend-dot tommy"></div>Tommy — Spartans</div>
-  <div class="legend-item"><div class="legend-dot emma"></div>Emma — Rapids</div>
-  <div class="legend-item"><div class="legend-dot avery"></div>Avery — Lasers</div>
+  <div class="legend-item"><div class="legend-dot tommy"></div>Tommy — Mavericks</div>
+  <div class="legend-item"><div class="legend-dot emma"></div>Emma — TBD</div>
+  <div class="legend-item"><div class="legend-dot avery"></div>Avery — Crush</div>
 </div>
 
 <div class="download-all-wrap">
@@ -387,37 +387,26 @@
 
 <script>
 const games = [
-  // === TOMMY — BASEBALL (Spartans) — Baucom Elementary, 400 Hunter St ===
-  { date: "2026-08-22", dayName: "Sat", day: 22, month: "August", time: "10:00 AM", kid: "tommy", sport: "baseball", matchup: "Spartans vs Wolverines", homeAway: "Home", location: "Baucom Elementary, 400 Hunter St", eventType: "game" },
-  { date: "2026-08-29", dayName: "Sat", day: 29, month: "August", time: "11:00 AM", kid: "tommy", sport: "baseball", matchup: "Spartans at Fighting Illini", homeAway: "Away", location: "Baucom Elementary, 400 Hunter St", eventType: "game" },
-  { date: "2026-09-12", dayName: "Sat", day: 12, month: "September", time: "11:00 AM", kid: "tommy", sport: "baseball", matchup: "Spartans vs Bruins", homeAway: "Home", location: "Baucom Elementary, 400 Hunter St", eventType: "game" },
-  { date: "2026-09-19", dayName: "Sat", day: 19, month: "September", time: "10:00 AM", kid: "tommy", sport: "baseball", matchup: "Spartans at Huskers", homeAway: "Away", location: "Baucom Elementary, 400 Hunter St", eventType: "game" },
-  { date: "2026-09-26", dayName: "Sat", day: 26, month: "September", time: "1:00 PM", kid: "tommy", sport: "baseball", matchup: "Spartans vs Boilermakers", homeAway: "Home", location: "Baucom Elementary, 400 Hunter St", eventType: "game" },
-  { date: "2026-09-29", dayName: "Tue", day: 29, month: "September", time: "7:00 PM", kid: "tommy", sport: "baseball", matchup: "Spartans at Hawkeyes", homeAway: "Away", location: "Baucom Elementary, 400 Hunter St", eventType: "game" },
-  { date: "2026-10-03", dayName: "Sat", day: 3, month: "October", time: "10:00 AM", kid: "tommy", sport: "baseball", matchup: "Spartans at Golden Gophers", homeAway: "Away", location: "Baucom Elementary, 400 Hunter St", eventType: "game" },
-  { date: "2026-10-06", dayName: "Tue", day: 6, month: "October", time: "6:00 PM", kid: "tommy", sport: "baseball", matchup: "Spartans vs Hoosiers", homeAway: "Home", location: "Baucom Elementary, 400 Hunter St", eventType: "game" },
-  { date: "2026-10-10", dayName: "Sat", day: 10, month: "October", time: "11:00 AM", kid: "tommy", sport: "baseball", matchup: "Spartans at Nittany Lions", homeAway: "Away", location: "Baucom Elementary, 400 Hunter St", eventType: "game" },
+  // === TOMMY — BASKETBALL (Mavericks) — John M. Brown Community Center, Gym 1, 53 Hunter St ===
+  { date: "2026-12-05", dayName: "Sat", day: 5, month: "December", time: "12:00 PM", kid: "tommy", sport: "basketball", matchup: "Mavericks vs Bulls", homeAway: "Home", location: "John M. Brown Community Center, Gym 1, 53 Hunter St", eventType: "game" },
+  { date: "2026-12-12", dayName: "Sat", day: 12, month: "December", time: "9:00 AM", kid: "tommy", sport: "basketball", matchup: "Mavericks at Suns", homeAway: "Away", location: "John M. Brown Community Center, Gym 1, 53 Hunter St", eventType: "game" },
+  { date: "2026-12-19", dayName: "Sat", day: 19, month: "December", time: "2:00 PM", kid: "tommy", sport: "basketball", matchup: "Mavericks vs Celtics", homeAway: "Home", location: "John M. Brown Community Center, Gym 1, 53 Hunter St", eventType: "game" },
+  { date: "2027-01-09", dayName: "Sat", day: 9, month: "January", time: "10:00 AM", kid: "tommy", sport: "basketball", matchup: "Mavericks at Hawks", homeAway: "Away", location: "John M. Brown Community Center, Gym 1, 53 Hunter St", eventType: "game" },
+  { date: "2027-01-16", dayName: "Sat", day: 16, month: "January", time: "11:00 AM", kid: "tommy", sport: "basketball", matchup: "Mavericks vs Nets", homeAway: "Home", location: "John M. Brown Community Center, Gym 1, 53 Hunter St", eventType: "game" },
+  { date: "2027-01-23", dayName: "Sat", day: 23, month: "January", time: "10:00 AM", kid: "tommy", sport: "basketball", matchup: "Mavericks at Wizards", homeAway: "Away", location: "John M. Brown Community Center, Gym 1, 53 Hunter St", eventType: "game" },
+  { date: "2027-01-30", dayName: "Sat", day: 30, month: "January", time: "10:00 AM", kid: "tommy", sport: "basketball", matchup: "Mavericks vs Hornets", homeAway: "Home", location: "John M. Brown Community Center, Gym 1, 53 Hunter St", eventType: "game" },
+  { date: "2027-02-06", dayName: "Sat", day: 6, month: "February", time: "11:00 AM", kid: "tommy", sport: "basketball", matchup: "Mavericks at Raptors", homeAway: "Away", location: "John M. Brown Community Center, Gym 1, 53 Hunter St", eventType: "game" },
+  { date: "2027-02-13", dayName: "Sat", day: 13, month: "February", time: "3:00 PM", kid: "tommy", sport: "basketball", matchup: "Mavericks vs 76ers", homeAway: "Home", location: "John M. Brown Community Center, Gym 1, 53 Hunter St", eventType: "game" },
 
-  // === AVERY — SOFTBALL (Lasers) — Salem Middle School (Small Field), 6150 Old Jenks Rd ===
-  { date: "2026-08-22", dayName: "Sat", day: 22, month: "August", time: "1:00 PM", kid: "avery", sport: "softball", matchup: "Lasers vs Bandits", homeAway: "Home", location: "Salem Middle School, 6150 Old Jenks Rd", eventType: "game" },
-  { date: "2026-08-29", dayName: "Sat", day: 29, month: "August", time: "2:45 PM", kid: "avery", sport: "softball", matchup: "Lasers at Comets", homeAway: "Away", location: "Salem Middle School, 6150 Old Jenks Rd", eventType: "game" },
-  { date: "2026-09-19", dayName: "Sat", day: 19, month: "September", time: "1:00 PM", kid: "avery", sport: "softball", matchup: "Lasers vs Sunbirds", homeAway: "Home", location: "Salem Middle School, 6150 Old Jenks Rd", eventType: "game" },
-  { date: "2026-09-21", dayName: "Mon", day: 21, month: "September", time: "6:00 PM", kid: "avery", sport: "softball", matchup: "Lasers vs Comets", homeAway: "Home", location: "Salem Middle School, 6150 Old Jenks Rd", eventType: "game" },
-  { date: "2026-09-26", dayName: "Sat", day: 26, month: "September", time: "1:00 PM", kid: "avery", sport: "softball", matchup: "Lasers at Sunbirds", homeAway: "Away", location: "Salem Middle School, 6150 Old Jenks Rd", eventType: "game" },
-  { date: "2026-09-28", dayName: "Mon", day: 28, month: "September", time: "6:00 PM", kid: "avery", sport: "softball", matchup: "Lasers vs Riptide", homeAway: "Home", location: "Salem Middle School, 6150 Old Jenks Rd", eventType: "game" },
-  { date: "2026-10-03", dayName: "Sat", day: 3, month: "October", time: "2:45 PM", kid: "avery", sport: "softball", matchup: "Lasers at Bandits", homeAway: "Away", location: "Salem Middle School, 6150 Old Jenks Rd", eventType: "game" },
-  { date: "2026-10-05", dayName: "Mon", day: 5, month: "October", time: "6:00 PM", kid: "avery", sport: "softball", matchup: "Lasers at Peppers", homeAway: "Away", location: "Salem Middle School, 6150 Old Jenks Rd", eventType: "game" },
-  { date: "2026-10-10", dayName: "Sat", day: 10, month: "October", time: "9:00 AM", kid: "avery", sport: "softball", matchup: "Lasers vs Comets", homeAway: "Home", location: "Salem Middle School, 6150 Old Jenks Rd", eventType: "game" },
-
-  // === EMMA — SOCCER (Rapids) — Pleasant Park, 3400 Pleasant Plains Rd ===
-  { date: "2026-09-12", dayName: "Sat", day: 12, month: "September", time: "12:00 PM", kid: "emma", sport: "soccer", matchup: "Rapids at Mountains", homeAway: "", location: "Pleasant Park, Field 2A", eventType: "game" },
-  { date: "2026-09-19", dayName: "Sat", day: 19, month: "September", time: "11:00 AM", kid: "emma", sport: "soccer", matchup: "Rapids at Canyons", homeAway: "", location: "Pleasant Park, Field 2A", eventType: "game" },
-  { date: "2026-09-26", dayName: "Sat", day: 26, month: "September", time: "1:00 PM", kid: "emma", sport: "soccer", matchup: "Rapids vs Glaciers", homeAway: "", location: "Pleasant Park, Field 2A", eventType: "game" },
-  { date: "2026-10-03", dayName: "Sat", day: 3, month: "October", time: "12:00 PM", kid: "emma", sport: "soccer", matchup: "Rapids vs Whirlpools", homeAway: "", location: "Pleasant Park, Field 2A", eventType: "game" },
-  { date: "2026-10-10", dayName: "Sat", day: 10, month: "October", time: "11:00 AM", kid: "emma", sport: "soccer", matchup: "Rapids vs Mountains", homeAway: "", location: "Pleasant Park, Field 2A", eventType: "game" },
-  { date: "2026-10-13", dayName: "Tue", day: 13, month: "October", time: "6:00 PM", kid: "emma", sport: "soccer", matchup: "Rapids vs Canyons", homeAway: "", location: "Pleasant Park, Field 2A", eventType: "game" },
-  { date: "2026-10-17", dayName: "Sat", day: 17, month: "October", time: "11:00 AM", kid: "emma", sport: "soccer", matchup: "Rapids at Glaciers", homeAway: "", location: "Pleasant Park, Field 2A", eventType: "game" },
-  { date: "2026-10-24", dayName: "Sat", day: 24, month: "October", time: "12:00 PM", kid: "emma", sport: "soccer", matchup: "Rapids at Volcanos", homeAway: "", location: "Pleasant Park, Field 2A", eventType: "game" },
+  // === AVERY — BASKETBALL (Crush) — Apex Friendship Middle, 7701 Humie Olive Rd ===
+  { date: "2026-12-05", dayName: "Sat", day: 5, month: "December", time: "10:00 AM", kid: "avery", sport: "basketball", matchup: "Crush", homeAway: "", location: "Apex Friendship Middle, 7701 Humie Olive Rd", eventType: "game" },
+  { date: "2026-12-12", dayName: "Sat", day: 12, month: "December", time: "9:00 AM", kid: "avery", sport: "basketball", matchup: "Crush", homeAway: "", location: "Apex Friendship Middle, 7701 Humie Olive Rd", eventType: "game" },
+  { date: "2026-12-19", dayName: "Sat", day: 19, month: "December", time: "11:00 AM", kid: "avery", sport: "basketball", matchup: "Crush", homeAway: "", location: "Apex Friendship Middle, 7701 Humie Olive Rd", eventType: "game" },
+  { date: "2027-01-09", dayName: "Sat", day: 9, month: "January", time: "10:00 AM", kid: "avery", sport: "basketball", matchup: "Crush", homeAway: "", location: "Apex Friendship Middle, 7701 Humie Olive Rd", eventType: "game" },
+  { date: "2027-01-16", dayName: "Sat", day: 16, month: "January", time: "11:00 AM", kid: "avery", sport: "basketball", matchup: "Crush", homeAway: "", location: "Apex Friendship Middle, 7701 Humie Olive Rd", eventType: "game" },
+  { date: "2027-01-23", dayName: "Sat", day: 23, month: "January", time: "12:00 PM", kid: "avery", sport: "basketball", matchup: "Crush", homeAway: "", location: "Apex Friendship Middle, 7701 Humie Olive Rd", eventType: "game" },
+  { date: "2027-01-30", dayName: "Sat", day: 30, month: "January", time: "11:00 AM", kid: "avery", sport: "basketball", matchup: "Crush", homeAway: "", location: "Apex Friendship Middle, 7701 Humie Olive Rd", eventType: "game" },
+  { date: "2027-02-06", dayName: "Sat", day: 6, month: "February", time: "12:00 PM", kid: "avery", sport: "basketball", matchup: "Crush", homeAway: "", location: "Apex Friendship Middle, 7701 Humie Olive Rd", eventType: "game" },
 ];
 
 // Convert "9:00 AM" style time to minutes for proper sorting
@@ -494,7 +483,7 @@ function renderGames(filter = 'all') {
     card.dataset.kid = g.kid;
     card.style.animationDelay = `${i * 0.03}s`;
 
-    const sportIcons = { baseball: '⚾', soccer: '⚽', softball: '🥎', football: '🏈' };
+    const sportIcons = { baseball: '⚾', soccer: '⚽', softball: '🥎', football: '🏈', basketball: '🏀' };
     const kidNames = { tommy: 'Tommy', emma: 'Emma', avery: 'Avery' };
     const sportIcon = sportIcons[g.sport] || '🏅';
     const kidName = kidNames[g.kid] || g.kid;
@@ -525,9 +514,9 @@ function renderGames(filter = 'all') {
 
 function highlightTeam(matchup, kid) {
   const teams = {
-    tommy: ['Spartans'],
-    emma: ['Rapids'],
-    avery: ['Lasers']
+    tommy: ['Mavericks'],
+    emma: [],
+    avery: ['Crush']
   };
   const kidTeams = teams[kid] || [];
   let result = matchup;
@@ -559,7 +548,7 @@ function gameToIcsDatetime(g) {
 function gameToVevent(g) {
   const { dtstart, dtend } = gameToIcsDatetime(g);
   const kidNames = { tommy: 'Tommy', emma: 'Emma', avery: 'Avery' };
-  const sportIcons = { baseball: '⚾', soccer: '⚽', softball: '🥎', football: '🏈' };
+  const sportIcons = { baseball: '⚾', soccer: '⚽', softball: '🥎', football: '🏈', basketball: '🏀' };
   const kidName = kidNames[g.kid] || g.kid;
   const sportIcon = sportIcons[g.sport] || '🏅';
   const summary = `${sportIcon} ${kidName}: ${g.matchup}`;
@@ -630,7 +619,7 @@ function downloadSingleGame(index) {
 function downloadAllIcs() {
   const vevents = games.map(g => gameToVevent(g));
   const ics = makeIcsFile(vevents);
-  downloadIcs(ics, 'all-games-fall-2026.ics');
+  downloadIcs(ics, 'all-games-winter-2026-27.ics');
 }
 
 function filterGames(filter) {
